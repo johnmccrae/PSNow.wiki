@@ -5,7 +5,7 @@ A PowerShell module that uses Plaster to create a new module for you! In essence
 
 This module is based on some really fine work by Mike Robbins,Markus Kraus and Kevin Marquette.
 
-When you run the module with all options accepted it will create every single thing you need to fully create, test, and deploy your module from the various VSCode settings file, the nuspec file needed to create a package, help file stubs and everything in between.
+When you run the module with all options accepted it will create every single thing you need to fully create, test, and deploy your module from the various files, the nuspec file needed to create a package, help file stubs and everything in between.
 
 ## Compatibility
 This module is designed to run under PowerShell Core or PowerShell Desktop so it will run correctly on Windows, OSX and Linux
