@@ -15,8 +15,8 @@ Pull the files down and install them where you wish.
 
 ## Usage
 ```powershell
-import-module new-mypsmodule
-New-MyPSModule -MyNewModuleName mynewmodule -BaseManifest PlasterManifest-extended2.xml -Modulepath "C:\modules"
+import-module new-mypsmodule.ps1
+New-MyPSModule -MyNewModuleName mynewmodule -BaseManifest PlasterManifest-extended2.xml -Modulepath "C:\modules" -OR- "~/modules"
 ```
 
 ## Where to start
